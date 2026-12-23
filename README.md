@@ -1,3 +1,5 @@
+<img src="https://capsule-render.vercel.app/api?type=rect&height=4&color=0:0d1117,50:00f0ff,100:0d1117&section=header" width="100%" alt="" />
+
 <div align="center">
 
 # 💫 Akash Kumar
@@ -15,7 +17,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:00f0ff,100:0d1117" width="100%" alt="" />
 
 ### ⚡ Systems Engineering Metrics & Empirical Highlights
 
@@ -31,7 +33,7 @@
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:00f0ff,100:0d1117" width="100%" alt="" />
 
 ### 👨‍💻 About Me & Engineering Thesis
 
@@ -43,7 +45,7 @@ I am a systems and AI infrastructure engineer focused on **GPU memory architectu
 - 📐 **Formal Computation & Visualization:** Interactive topological DAG engines, Turing Machine tape visualizers, pushdown automata (PDA) stack simulators, and automated counter-example finders.
 - 🔬 **Engineering Philosophy:** Designing hardware-conscious systems software, verifying microsecond telemetry, and building rich developer tools.
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:00f0ff,100:0d1117" width="100%" alt="" />
 
 ### 🛠️ Technical Arsenal & Technology Stack
 
@@ -136,7 +138,7 @@ I am a systems and AI infrastructure engineer focused on **GPU memory architectu
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:00f0ff,100:0d1117" width="100%" alt="" />
 
 ### 🌟 Featured Flagship Systems
 
@@ -264,18 +266,21 @@ I am a systems and AI infrastructure engineer focused on **GPU memory architectu
   </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:0d1117,50:00f0ff,100:0d1117" width="100%" alt="" />
 
 ### 📊 GitHub Activity & Telemetry
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akash20065ray-sys&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=76b900&icon_color=76b900&text_color=c9d1d9" alt="Akash's GitHub Stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash20065ray-sys&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=76b900&text_color=c9d1d9" alt="Top Languages" width="49%" />
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akash20065ray-sys&show_icons=true&theme=tokyonight&hide_border=false&border_color=21262d&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9" alt="Akash's GitHub Stats" />
+  &nbsp;&nbsp;
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash20065ray-sys&layout=compact&theme=tokyonight&hide_border=false&border_color=21262d&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9" alt="Top Languages" />
+</p>
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=akash20065ray-sys&theme=tokyonight&background=0d1117&border=30363d&stroke=76b900&ring=76b900&fire=76b900&currStreakNum=76b900&sideNums=ffffff&currStreakLabel=76b900" alt="GitHub Streak" width="98.5%" />
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akash20065ray-sys&theme=tokyonight&background=0d1117&border=21262d&stroke=00f0ff&ring=00f0ff&fire=00f0ff&currStreakNum=00f0ff&sideNums=ffffff&currStreakLabel=00f0ff" alt="GitHub Streak" width="82%" />
+</p>
 
 </div>
 
@@ -284,3 +289,5 @@ I am a systems and AI infrastructure engineer focused on **GPU memory architectu
 <div align="center">
   <sub>Engineered with precision by <b>Akash Kumar</b> • AI Systems & GPU Infrastructure • VIT Pune</sub>
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,100:0d1117&height=90&section=footer&opacity=0.25" width="100%" alt="" />
