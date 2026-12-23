@@ -1,4 +1,4 @@
-﻿<div align="center">
+<div align="center">
 
 # 💫 Akash Kumar
 ### AI Systems & GPU Infrastructure • Low-Level Systems • Deep Learning Runtimes
