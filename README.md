@@ -269,21 +269,31 @@ I am a systems and AI infrastructure engineer focused on **GPU memory architectu
 
 ---
 
-### 📊 GitHub Activity & Telemetry
+### 📈 Engineering Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akash20065ray-sys&show_icons=true&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=00f0ff&icon_color=00f0ff&text_color=c9d1d9" alt="Akash's GitHub Stats" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akash20065ray-sys&layout=compact&theme=tokyonight&hide_border=false&border_color=30363d&bg_color=0d1117&title_color=00f0ff&text_color=c9d1d9" alt="Top Languages" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akash20065ray-sys&theme=github_dark" alt="GitHub Contribution Overview" width="98%" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=akash20065ray-sys&theme=tokyonight&background=0d1117&border=30363d&stroke=00f0ff&ring=00f0ff&fire=00f0ff&currStreakNum=00f0ff&sideNums=ffffff&currStreakLabel=00f0ff" alt="GitHub Streak" width="98.5%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akash20065ray-sys&theme=github_dark" alt="GitHub Summary Stats" width="48%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akash20065ray-sys&theme=github_dark" alt="Repositories by Language" width="48%" />
 
 </div>
 
-<br/>
+---
 
 <div align="center">
-  <sub>Engineered with precision by <b>Akash Kumar</b> • AI Systems & GPU Infrastructure • VIT Pune</sub>
+
+**Let's Connect**
+
+Open to **AI Systems**, **GPU Infrastructure**, and **Low-Level Engineering** roles, internships, and research collaborations.
+
+[akash20065ray@gmail.com](mailto:akash20065ray@gmail.com) · [GitHub](https://github.com/akash20065ray-sys) · [Crimson Orbit Demo](https://akash20065ray-sys.github.io/Crimson_Orbit/) · [VALENCE Demo](https://akash20065ray-sys.github.io/VALENCE_2.0/)
+
+<br/>
+
+<sub>© 2026 Akash Kumar · B.Tech Computer Engineering, VIT Pune, India</sub>
+
 </div>
