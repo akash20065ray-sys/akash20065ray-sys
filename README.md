@@ -1,116 +1,193 @@
-<p align="center">
-  <img src="./assets/banner.svg" alt="Akash Kumar — AI Systems & Low-Level Engineering" width="100%" />
-</p>
+<div align="center">
 
-Computer Engineering student at **VIT Pune** building AI infrastructure, storage engines, and low-level systems from scratch to understand performance and memory under the hood.  
-Focused on writing clean, testable software across **Python**, **Rust**, **x86 Assembly**, and **TypeScript**.
+# Akash Kumar
+
+### Computer Engineering Student | AI Systems & Backend Engineering
+
+I build intelligent systems, AI infrastructure, backend services, and low-level software from scratch to understand how modern computing works under the hood. My work focuses on LLM serving runtimes, Rust storage engines, ML observability, and bare-metal systems programming at **VIT Pune**.
 
 <p>
-  <a href="mailto:akash20065ray@gmail.com"><img src="https://img.shields.io/badge/Email-akash20065ray%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=3fb950" alt="Email" /></a>
-  <a href="https://akash20065ray-sys.github.io/Crimson_Orbit/"><img src="https://img.shields.io/badge/Live%20Demo-Crimson%20Orbit-161b22?style=flat-square&logo=googlechrome&logoColor=3fb950" alt="Crimson Orbit Demo" /></a>
-  <a href="https://akash20065ray-sys.github.io/VALENCE_2.0/"><img src="https://img.shields.io/badge/Live%20Demo-VALENCE-161b22?style=flat-square&logo=rust&logoColor=3fb950" alt="VALENCE Demo" /></a>
+  <a href="https://github.com/akash20065ray-sys"><img src="https://img.shields.io/badge/GitHub-akash20065ray--sys-161b22?style=flat-square&logo=github&logoColor=e6edf3" alt="GitHub profile" /></a>
+  <a href="mailto:akash20065ray@gmail.com"><img src="https://img.shields.io/badge/Email-akash20065ray%40gmail.com-161b22?style=flat-square&logo=gmail&logoColor=3fb950" alt="Email Akash Kumar" /></a>
 </p>
 
----
-
-### Technical Interests
-
-- **LLM Inference & GPU Memory** — Paged KV-cache allocation, prefix caching, and continuous batching
-- **Storage & Concurrency** — Thread-per-core architectures, custom allocators, WAL, and protocol parsing
-- **Bare-Metal & Architecture** — 16-bit real-mode x86 assembly, MBR bootloaders, and hardware timing interfaces
-- **Applied ML & Observability** — Drift detection, root-cause analysis, and grounded multi-agent workflows
-- **Interactive Developer Tools** — Visual simulators for discrete mathematics, automata, and systems behavior
+</div>
 
 ---
 
-### Tech Stack
+## Tech Stack
 
-| Category | Technologies |
-| :--- | :--- |
-| **Languages** | ![Python](https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=e6edf3) ![Rust](https://img.shields.io/badge/Rust-161b22?style=flat-square&logo=rust&logoColor=e6edf3) ![x86 ASM](https://img.shields.io/badge/x86%20Assembly-161b22?style=flat-square&logo=assemblyscript&logoColor=e6edf3) ![TypeScript](https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=e6edf3) ![JavaScript](https://img.shields.io/badge/JavaScript-161b22?style=flat-square&logo=javascript&logoColor=e6edf3) |
-| **AI & Data** | ![PyTorch](https://img.shields.io/badge/PyTorch-161b22?style=flat-square&logo=pytorch&logoColor=e6edf3) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-161b22?style=flat-square&logo=huggingface&logoColor=e6edf3) ![NumPy](https://img.shields.io/badge/NumPy-161b22?style=flat-square&logo=numpy&logoColor=e6edf3) ![scikit-learn](https://img.shields.io/badge/scikit--learn-161b22?style=flat-square&logo=scikitlearn&logoColor=e6edf3) |
-| **Backend & Web** | ![FastAPI](https://img.shields.io/badge/FastAPI-161b22?style=flat-square&logo=fastapi&logoColor=e6edf3) ![Next.js](https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=e6edf3) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-161b22?style=flat-square&logo=tailwindcss&logoColor=e6edf3) ![PostGIS](https://img.shields.io/badge/PostGIS-161b22?style=flat-square&logo=postgresql&logoColor=e6edf3) |
-| **Infrastructure** | ![Docker](https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=e6edf3) ![Linux](https://img.shields.io/badge/Linux-161b22?style=flat-square&logo=linux&logoColor=e6edf3) ![Git](https://img.shields.io/badge/Git-161b22?style=flat-square&logo=git&logoColor=e6edf3) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-161b22?style=flat-square&logo=githubactions&logoColor=e6edf3) |
+<div align="center">
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,rust,ts,js,html,css&theme=dark" alt="Python, Rust, TypeScript, JavaScript, HTML, CSS" />
+</p>
+<sub>Python · Rust · TypeScript · JavaScript · 16-bit x86 Assembly · HTML · CSS</sub>
+
+<br/><br/>
+
+**AI / Machine Learning**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch and scikit-learn" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/huggingface/e6edf3" width="44" height="44" alt="Hugging Face" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/numpy/e6edf3" width="44" height="44" alt="NumPy" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/e6edf3" width="44" height="44" alt="Pandas" />
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/scipy/e6edf3" width="44" height="44" alt="SciPy" />
+</p>
+<sub>PyTorch · scikit-learn · Hugging Face Transformers · NumPy · Pandas · SciPy</sub>
+
+<br/><br/>
+
+**Backend & Infrastructure**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,nextjs,tailwind,postgres,supabase,docker&theme=dark" alt="FastAPI, Next.js, Tailwind CSS, PostgreSQL, Supabase, Docker" />
+</p>
+<sub>FastAPI · Next.js · Tailwind CSS · PostgreSQL / PostGIS · Supabase · Docker</sub>
+
+<br/><br/>
+
+**Development Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux&theme=dark" alt="Git, GitHub, Linux" />
+</p>
+<sub>Git · GitHub · Linux</sub>
+
+</div>
 
 ---
 
-### Featured Projects
+## Currently Exploring
+
+- LLM inference optimization and KV-cache scheduling trade-offs
+- AI agents and grounded multi-agent architectures
+- GPU computing and memory-bandwidth bottlenecks
+- Distributed systems and shard-per-core storage designs
+- Low-level systems programming in Rust and x86 assembly
+
+---
+
+## Featured Projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/akash20065ray-sys/nano-vllm">nano-vllm</a> · <sub>AI Infrastructure</sub></h4>
-      <p>A lightweight LLM inference engine built to explore how modern language models manage memory and serve concurrent requests efficiently.</p>
-      <p><sub>Python · PyTorch · FastAPI</sub></p>
+      <h3><a href="https://github.com/akash20065ray-sys/nano-vllm">nano-vllm</a></h3>
+      <p>Lightweight LLM inference engine exploring efficient GPU memory management and request batching.</p>
+      <p><sub><b>Stack:</b> Python · PyTorch · Transformers · FastAPI</sub></p>
+      <ul>
+        <li>16-token paged KV-cache with per-sequence virtual page tables</li>
+        <li>Copy-on-write prefix sharing with rolling SHA-256 hash cache</li>
+        <li>Iteration-level continuous batching and CPU block swapping</li>
+        <li>Live 2D block visualizer UI and 4-baseline benchmark harness</li>
+      </ul>
       <p><a href="https://github.com/akash20065ray-sys/nano-vllm">Repository</a> · <a href="https://github.com/akash20065ray-sys/nano-vllm/tree/main/benchmark">Benchmarks</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/akash20065ray-sys/VALENCE_2.0">VALENCE</a> · <sub>Storage Engine</sub></h4>
-      <p>A Redis-compatible in-memory key-value database written in Rust to study thread-per-core concurrency, custom allocators, and durability.</p>
-      <p><sub>Rust · RESP2/RESP3 · AVX2</sub></p>
+      <h3><a href="https://github.com/akash20065ray-sys/VALENCE_2.0">VALENCE</a></h3>
+      <p>Redis-compatible in-memory key-value engine written from scratch in Rust.</p>
+      <p><sub><b>Stack:</b> Rust · RESP2/RESP3 · crossbeam · Criterion</sub></p>
+      <ul>
+        <li>Thread-per-core sharding via Murmur3-32 and Jump Consistent Hash</li>
+        <li>Robin Hood hash map and 64-bit bitmapped slot allocator</li>
+        <li>AVX2 SIMD CRLF delimiter scanner with scalar fallback</li>
+        <li>4-tier timing wheel, WAL, and binary snapshot subsystems</li>
+      </ul>
       <p><a href="https://github.com/akash20065ray-sys/VALENCE_2.0">Repository</a> · <a href="https://akash20065ray-sys.github.io/VALENCE_2.0/">Live Demo</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/akash20065ray-sys/Crimson_Orbit">Crimson Orbit</a> · <sub>Bare-Metal Systems</sub></h4>
-      <p>A bootable 16-bit x86 audio synthesis platform paired with an interactive browser studio for exploring real-mode hardware programming.</p>
-      <p><sub>x86 Assembly · JavaScript · Web Audio</sub></p>
+      <h3><a href="https://github.com/akash20065ray-sys/Crimson_Orbit">Crimson Orbit</a></h3>
+      <p>Bootable 16-bit x86 audio synthesis platform paired with an interactive browser studio.</p>
+      <p><sub><b>Stack:</b> 16-bit x86 Assembly · JavaScript · Python · Web Audio</sub></p>
+      <ul>
+        <li>Custom MBR bootloader and real-mode x86 audio kernel</li>
+        <li>Speaker, keyboard, and multi-instrument assembly modules</li>
+        <li>Browser studio frontend hosted via GitHub Pages</li>
+        <li>Benchmark scripts, architecture docs, and technical paper PDF</li>
+      </ul>
       <p><a href="https://github.com/akash20065ray-sys/Crimson_Orbit">Repository</a> · <a href="https://akash20065ray-sys.github.io/Crimson_Orbit/">Live Demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/akash20065ray-sys/Argus-ML">Argus-ML</a> · <sub>ML Observability</sub></h4>
-      <p>A monitoring backend that tracks machine learning data drift, isolates root-cause features, and prioritizes alerts using classical data structures.</p>
-      <p><sub>Python · FastAPI · pytest</sub></p>
+      <h3><a href="https://github.com/akash20065ray-sys/Argus-ML">Argus-ML</a></h3>
+      <p>ML observability backend for real-time drift detection and root-cause triage.</p>
+      <p><sub><b>Stack:</b> Python · FastAPI · NumPy · SciPy · scikit-learn</sub></p>
+      <ul>
+        <li>Streaming ingestion buffer and sliding-window metric tracking</li>
+        <li>KS and PSI statistical drift checks against baseline distributions</li>
+        <li>Reverse DAG traversal for root-cause feature isolation</li>
+        <li>Max-heap alert prioritization with automated backend tests</li>
+      </ul>
       <p><a href="https://github.com/akash20065ray-sys/Argus-ML">Repository</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/akash20065ray-sys/Logic_verse">LogicVerse</a> · <sub>Developer Tooling</sub></h4>
-      <p>An interactive visual workspace for building, simulating, and understanding discrete mathematics structures and automata models.</p>
-      <p><sub>TypeScript · Next.js · Tailwind CSS</sub></p>
+      <h3><a href="https://github.com/akash20065ray-sys/Logic_verse">LogicVerse</a></h3>
+      <p>Visual IDE for building and simulating discrete mathematics and automata models.</p>
+      <p><sub><b>Stack:</b> TypeScript · Next.js 15 · Tailwind CSS · Zustand</sub></p>
+      <ul>
+        <li>Node-based topological DAG canvas using React Flow</li>
+        <li>Interactive DFA/NFA, PDA stack, and Turing machine simulations</li>
+        <li>Set theory Venn visualizations and cardinality utilities</li>
+        <li>Context-aware study assistant and Vitest setup</li>
+      </ul>
       <p><a href="https://github.com/akash20065ray-sys/Logic_verse">Repository</a></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/akash20065ray-sys/ORCA">ORCA</a> · <sub>Multi-Agent System</sub></h4>
-      <p>A marine intelligence assistant (SIH <code>SIH26176</code>) coordinating 8 specialized agents over live ocean and weather feeds for risk and routing.</p>
-      <p><sub>Python · FastAPI · PostGIS · Leaflet</sub></p>
+      <h3><a href="https://github.com/akash20065ray-sys/ORCA">ORCA</a></h3>
+      <p>Multi-agent marine intelligence system built for Smart India Hackathon (<code>SIH26176</code>).</p>
+      <p><sub><b>Stack:</b> Python · FastAPI · PostGIS · Supabase · Leaflet</sub></p>
+      <ul>
+        <li>Planning agent routing queries across 8 specialized domain agents</li>
+        <li>Live connectors for Open-Meteo, NOAA, Copernicus, INCOIS, and IMD</li>
+        <li>Deterministic safety scoring, hazard alerts, and sea routing</li>
+        <li>Interactive Leaflet map interface and containerized backend</li>
+      </ul>
       <p><a href="https://github.com/akash20065ray-sys/ORCA">Repository</a></p>
     </td>
   </tr>
 </table>
 
-<sub>Full architecture diagrams, engineering trade-offs, benchmarks, and setup instructions live inside each repository.</sub>
+---
+
+## Engineering Highlights
+
+| Area | Verified Implementation / Measurement |
+| :--- | :--- |
+| **KV-Cache & Batching** | `nano-vllm` benchmark harness (`benchmark/results/benchmark_metrics.json`, 2,306-token workload): fragmentation reduced from **73.02%** (static contiguous) to **3.42%** (paged + prefix cache + continuous batching + swap); throughput scaled from **817.15** to **7,743.97 tok/s**. |
+| **Storage, SIMD & Concurrency** | `VALENCE` implements dual-licensed (`MIT OR Apache-2.0`) shard-per-core storage in Rust with `_mm256` AVX2 CRLF parsing (`src/protocol/simd.rs`), `crossbeam` concurrency, and Criterion microbenchmarks (`benches/suite.rs`). |
+| **Bare-Metal x86 Audio** | `Crimson Orbit` (`Assets/Documentation/BENCHMARK_RESULTS.json`, 1,000 iterations): **14.7 KB** real-mode kernel binary, **0.89 µs** mean dispatch latency, **11.8 ms** audio latency, and **12.4 MB** memory footprint. |
+| **Grounded Agent Systems** | `ORCA` isolates LLM query planning from deterministic risk, routing, and oceanographic calculations across 8 domain agent modules under `backend/agents/`. |
 
 ---
 
-### Currently Exploring
+## GitHub Activity
 
-- **GPU Kernel & Inference Optimization** — Memory bandwidth limits, quantized KV-caches, and scheduling trade-offs
-- **Lock-Free & Shard-Per-Core Systems** — Cache-friendly layouts and predictable tail latency in Rust
-- **Automated Verification & Benchmarking** — Reproducible harness design and continuous integration
-- **Formal Methods & Visualization** — Turning abstract algorithms into inspectable, step-through tools
+<div align="center">
 
----
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akash20065ray-sys&theme=github_dark" alt="Akash Kumar GitHub contribution overview" width="100%" />
 
-### GitHub Activity
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akash20065ray-sys&theme=github_dark" alt="Akash Kumar GitHub statistics" width="49%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akash20065ray-sys&theme=github_dark" alt="Akash Kumar top languages by repository" width="49%" />
 
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akash20065ray-sys&theme=github_dark" alt="Contribution Overview" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akash20065ray-sys&theme=github_dark" alt="GitHub Stats" width="49%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akash20065ray-sys&theme=github_dark" alt="Languages by Repository" width="49%" />
-</p>
+</div>
 
 ---
 
-### Connect
+## Connect
 
-Open to internships, research collaborations, and systems engineering roles.
+Open to internships, research collaborations, and AI systems or backend engineering roles.
 
-- **Email:** [akash20065ray@gmail.com](mailto:akash20065ray@gmail.com)
 - **GitHub:** [github.com/akash20065ray-sys](https://github.com/akash20065ray-sys)
+- **Email:** [akash20065ray@gmail.com](mailto:akash20065ray@gmail.com)
 - **Location:** Pune, India · B.Tech Computer Engineering, VIT Pune
